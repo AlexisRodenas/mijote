@@ -1,0 +1,446 @@
+[
+  {
+    "title": "Spaghetti à la bolognaise maison",
+    "description": "La sauce mijote doucement pendant que les pâtes cuisent : un classique du soir qui plaît à tout le monde.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 45, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["italien", "pâtes", "famille"],
+    "ingredients": [
+      ["bœuf haché", 400, "G"], ["spaghetti", 400, "G"], ["oignon", 1, "PIECE"], ["carotte", 1, "PIECE"],
+      ["céleri branche", 1, "PIECE", true], ["ail", 2, "PIECE"], ["tomates concassées", 800, "G"],
+      ["concentré de tomate", 1, "TBSP"], ["herbes de Provence", 1, "TSP"], ["huile d'olive", 2, "TBSP"],
+      ["parmesan", 40, "G", true], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Hacher finement l'oignon, la carotte, le céleri et l'ail.",
+      "Les faire revenir 5 minutes dans l'huile d'olive, puis ajouter le bœuf haché et le laisser dorer en l'émiettant.",
+      "Ajouter les tomates concassées, le concentré et les herbes. Saler, poivrer et laisser mijoter 35 minutes à feu doux.",
+      "Cuire les spaghetti dans une grande casserole d'eau salée, les égoutter et les servir nappés de sauce, avec du parmesan."
+    ]
+  },
+  {
+    "title": "Curry de pois chiches au lait de coco",
+    "description": "Un curry doux et parfumé, prêt en une demi-heure, entièrement végétal.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 25, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["vegan", "épicé", "rapide"],
+    "ingredients": [
+      ["pois chiches cuits", 500, "G"], ["lait de coco", 400, "ML"], ["tomates concassées", 400, "G"],
+      ["oignon", 1, "PIECE"], ["ail", 2, "PIECE"], ["gingembre frais", 10, "G"], ["curry en poudre", 2, "TBSP"],
+      ["épinards frais", 150, "G"], ["riz basmati", 300, "G"], ["coriandre fraîche", 0.5, "PIECE", true],
+      ["huile de tournesol", 1, "TBSP"], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Émincer l'oignon, râper l'ail et le gingembre, puis les faire fondre dans l'huile.",
+      "Ajouter le curry et remuer une minute pour libérer ses arômes.",
+      "Verser les tomates, le lait de coco et les pois chiches égouttés. Laisser mijoter 15 minutes.",
+      "Pendant ce temps, cuire le riz. Ajouter les épinards au curry deux minutes avant la fin.",
+      "Servir avec le riz et un peu de coriandre ciselée."
+    ]
+  },
+  {
+    "title": "Omelette baveuse aux champignons et à la ciboulette",
+    "description": "Le repas express quand le frigo est presque vide.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 10, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["végétarien", "rapide", "œufs"],
+    "ingredients": [
+      ["œuf", 8, "PIECE"], ["champignon de Paris", 250, "G"], ["ciboulette", 0.5, "PIECE"], ["beurre", 20, "G"],
+      ["lait", 50, "ML", true], ["salade verte", 1, "PIECE", true], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Émincer les champignons et les faire dorer dans la moitié du beurre. Réserver.",
+      "Battre les œufs avec le lait, la ciboulette ciselée, le sel et le poivre.",
+      "Faire fondre le reste du beurre, verser les œufs et ramener les bords vers le centre à la spatule.",
+      "Quand le dessus est encore crémeux, ajouter les champignons, plier l'omelette et servir avec la salade."
+    ]
+  },
+  {
+    "title": "Cuisses de poulet rôties aux légumes du soleil",
+    "description": "Tout cuit ensemble dans le même plat : peu de vaisselle, beaucoup de goût.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 50, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["four", "famille", "volaille"],
+    "ingredients": [
+      ["cuisse de poulet", 4, "PIECE"], ["pomme de terre", 800, "G"], ["courgette", 2, "PIECE"],
+      ["poivron rouge", 2, "PIECE"], ["oignon rouge", 2, "PIECE"], ["ail", 4, "PIECE"], ["thym séché", 1, "TSP"],
+      ["huile d'olive", 3, "TBSP"], ["sel", 2, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Préchauffer le four à 200 °C.",
+      "Couper les pommes de terre en quartiers, les courgettes et les poivrons en gros morceaux, les oignons en quartiers.",
+      "Les mélanger dans un grand plat avec l'huile, le thym, l'ail en chemise, le sel et le poivre.",
+      "Poser les cuisses de poulet par-dessus, peau vers le haut, et enfourner 50 minutes en arrosant à mi-cuisson."
+    ]
+  },
+  {
+    "title": "Saumon au four, beurre citronné et haricots verts",
+    "description": "Un poisson tendre et un légume croquant, prêts en trente minutes.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 20, "difficulty": "EASY", "cost": "EXPENSIVE",
+    "tags": ["poisson", "rapide", "léger"],
+    "ingredients": [
+      ["pavé de saumon", 4, "PIECE"], ["haricots verts", 500, "G"], ["riz basmati", 250, "G"], ["citron", 1, "PIECE"],
+      ["beurre", 30, "G"], ["persil", 0.5, "PIECE", true], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Préchauffer le four à 180 °C. Cuire le riz.",
+      "Déposer les pavés dans un plat, arroser d'un filet de jus de citron, saler, poivrer et enfourner 15 minutes.",
+      "Cuire les haricots verts 8 minutes à l'eau bouillante salée.",
+      "Faire fondre le beurre avec le reste du jus de citron et le persil, en napper le saumon au moment de servir."
+    ]
+  },
+  {
+    "title": "Dahl de lentilles corail",
+    "description": "Des lentilles fondantes, des épices douces et une touche de citron vert.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 30, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["vegan", "indien", "économique"],
+    "ingredients": [
+      ["lentilles corail", 300, "G"], ["lait de coco", 400, "ML"], ["tomates concassées", 400, "G"],
+      ["oignon", 1, "PIECE"], ["ail", 2, "PIECE"], ["gingembre frais", 15, "G"], ["garam masala", 2, "TSP"],
+      ["cumin", 1, "TSP"], ["citron vert", 1, "PIECE"], ["riz basmati", 250, "G"],
+      ["coriandre fraîche", 0.5, "PIECE", true], ["huile de tournesol", 1, "TBSP"], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Rincer les lentilles jusqu'à ce que l'eau soit claire.",
+      "Faire revenir l'oignon, l'ail et le gingembre dans l'huile, puis ajouter les épices.",
+      "Ajouter les lentilles, les tomates, le lait de coco et 300 ml d'eau. Cuire 20 minutes en remuant souvent.",
+      "Saler, ajouter le jus du citron vert et servir avec le riz et la coriandre."
+    ]
+  },
+  {
+    "title": "Quiche aux lardons et à l'emmental",
+    "description": "Une quiche généreuse, à servir chaude avec une salade verte.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 35, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["four", "tarte", "famille"],
+    "ingredients": [
+      ["pâte brisée", 1, "PIECE"], ["lardons", 200, "G"], ["œuf", 3, "PIECE"], ["crème liquide", 200, "ML"],
+      ["lait", 100, "ML"], ["emmental râpé", 70, "G"], ["noix de muscade", 1, "PINCH"],
+      ["salade verte", 1, "PIECE", true], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Préchauffer le four à 190 °C et étaler la pâte dans un moule en la piquant à la fourchette.",
+      "Faire dorer les lardons à sec et les répartir sur la pâte.",
+      "Battre les œufs avec la crème, le lait, la muscade et le poivre, puis verser sur les lardons.",
+      "Parsemer d'emmental et cuire 35 minutes, jusqu'à ce que la quiche soit dorée."
+    ]
+  },
+  {
+    "title": "Ratatouille mijotée",
+    "description": "Les légumes de l'été cuits doucement jusqu'à devenir fondants. Encore meilleure le lendemain.",
+    "servings": 4, "prepMinutes": 20, "cookMinutes": 45, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["vegan", "légumes", "provençal"],
+    "ingredients": [
+      ["aubergine", 1, "PIECE"], ["courgette", 2, "PIECE"], ["poivron rouge", 1, "PIECE"], ["poivron vert", 1, "PIECE"],
+      ["tomate", 4, "PIECE"], ["oignon", 2, "PIECE"], ["ail", 3, "PIECE"], ["herbes de Provence", 2, "TSP"],
+      ["feuille de laurier", 1, "PIECE"], ["huile d'olive", 4, "TBSP"], ["sel", 2, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Couper tous les légumes en dés de taille égale.",
+      "Faire revenir les oignons et les poivrons dans l'huile, puis ajouter l'aubergine et les courgettes.",
+      "Ajouter les tomates, l'ail, les herbes et le laurier. Saler, poivrer.",
+      "Couvrir et laisser mijoter 40 minutes à feu doux en remuant de temps en temps."
+    ]
+  },
+  {
+    "title": "Gratin de pommes de terre à la crème",
+    "description": "Des pommes de terre fondantes sous une croûte dorée.",
+    "servings": 4, "prepMinutes": 20, "cookMinutes": 60, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["végétarien", "four", "réconfortant"],
+    "ingredients": [
+      ["pomme de terre", 1, "KG"], ["crème liquide", 400, "ML"], ["lait", 300, "ML"], ["ail", 2, "PIECE"],
+      ["beurre", 20, "G"], ["noix de muscade", 1, "PINCH"], ["salade verte", 1, "PIECE", true],
+      ["sel", 2, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Préchauffer le four à 170 °C. Frotter un plat avec une gousse d'ail, puis le beurrer.",
+      "Éplucher les pommes de terre et les couper en fines rondelles, sans les rincer.",
+      "Les faire frémir 10 minutes dans le lait et la crème avec l'ail haché, la muscade, le sel et le poivre.",
+      "Verser le tout dans le plat et cuire 50 minutes, jusqu'à ce que le dessus soit bien doré."
+    ]
+  },
+  {
+    "title": "Chili con carne",
+    "description": "Bœuf, haricots rouges et épices : un plat complet qui se prépare en grande quantité.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 45, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["épicé", "mexicain", "famille"],
+    "ingredients": [
+      ["bœuf haché", 500, "G"], ["haricots rouges cuits", 500, "G"], ["tomates concassées", 800, "G"],
+      ["oignon", 2, "PIECE"], ["poivron rouge", 1, "PIECE"], ["ail", 2, "PIECE"], ["maïs doux", 150, "G", true],
+      ["cumin", 2, "TSP"], ["paprika", 1, "TSP"], ["piment de Cayenne", 1, "PINCH"], ["riz basmati", 300, "G"],
+      ["huile de tournesol", 1, "TBSP"], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Faire revenir les oignons, le poivron et l'ail dans l'huile.",
+      "Ajouter le bœuf et le faire dorer, puis les épices.",
+      "Verser les tomates, ajouter les haricots rouges égouttés et le maïs. Laisser mijoter 35 minutes.",
+      "Servir avec le riz cuit à part."
+    ]
+  },
+  {
+    "title": "Risotto crémeux aux champignons",
+    "description": "Le riz est arrosé de bouillon petit à petit : il faut rester près de la casserole, mais le résultat en vaut la peine.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 30, "difficulty": "MEDIUM", "cost": "MEDIUM",
+    "tags": ["végétarien", "italien", "riz"],
+    "ingredients": [
+      ["riz arborio", 320, "G"], ["champignon de Paris", 400, "G"], ["échalote", 2, "PIECE"], ["vin blanc", 100, "ML"],
+      ["cube de bouillon de légumes", 2, "PIECE"], ["parmesan", 60, "G"], ["beurre", 30, "G"],
+      ["huile d'olive", 2, "TBSP"], ["persil", 0.5, "PIECE", true], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Délayer les cubes dans 1,2 litre d'eau bouillante et garder ce bouillon au chaud.",
+      "Faire dorer les champignons émincés dans une poêle, puis réserver.",
+      "Faire suer les échalotes dans l'huile, ajouter le riz et le nacrer 2 minutes, puis déglacer au vin blanc.",
+      "Ajouter le bouillon louche par louche, en attendant qu'il soit absorbé à chaque fois, pendant 18 minutes.",
+      "Hors du feu, ajouter les champignons, le beurre et le parmesan. Couvrir 2 minutes avant de servir."
+    ]
+  },
+  {
+    "title": "Tarte aux poireaux et au chèvre",
+    "description": "La douceur des poireaux fondus et le caractère du chèvre.",
+    "servings": 4, "prepMinutes": 20, "cookMinutes": 35, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["végétarien", "tarte", "four"],
+    "ingredients": [
+      ["pâte brisée", 1, "PIECE"], ["poireau", 3, "PIECE"], ["fromage de chèvre", 150, "G"], ["œuf", 3, "PIECE"],
+      ["crème liquide", 200, "ML"], ["beurre", 20, "G"], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Préchauffer le four à 190 °C et garnir un moule de pâte.",
+      "Émincer les poireaux et les faire fondre 15 minutes dans le beurre, à couvert.",
+      "Battre les œufs avec la crème, saler et poivrer.",
+      "Répartir les poireaux sur la pâte, verser l'appareil, ajouter le chèvre en rondelles et cuire 35 minutes."
+    ]
+  },
+  {
+    "title": "Pâtes au pesto, tomates cerises et mozzarella",
+    "description": "Un plat frais et coloré en un quart d'heure.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 12, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["végétarien", "rapide", "pâtes"],
+    "ingredients": [
+      ["pâtes", 400, "G"], ["pesto", 120, "G"], ["tomate cerise", 250, "G"], ["mozzarella", 1, "PIECE"],
+      ["basilic frais", 0.5, "PIECE", true], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Cuire les pâtes dans une grande casserole d'eau salée.",
+      "Couper les tomates cerises en deux et la mozzarella en dés.",
+      "Égoutter les pâtes en gardant une louche d'eau de cuisson, puis les mélanger avec le pesto et cette eau.",
+      "Ajouter les tomates, la mozzarella et quelques feuilles de basilic."
+    ]
+  },
+  {
+    "title": "Croque-monsieur et salade verte",
+    "description": "Croustillant dehors, fondant dedans, avec une salade bien assaisonnée.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 10, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["rapide", "four", "famille"],
+    "ingredients": [
+      ["pain de mie", 8, "PIECE"], ["jambon blanc", 4, "PIECE"], ["emmental râpé", 100, "G"],
+      ["crème fraîche épaisse", 4, "TBSP"], ["beurre", 30, "G"], ["salade verte", 1, "PIECE"],
+      ["moutarde", 1, "TSP"], ["vinaigre balsamique", 1, "TBSP"], ["huile d'olive", 3, "TBSP"]
+    ],
+    "steps": [
+      "Préchauffer le four en mode grill.",
+      "Beurrer les tranches de pain, les garnir de jambon et d'un peu d'emmental, puis les refermer.",
+      "Napper le dessus de crème, parsemer du reste d'emmental et passer sous le grill 8 à 10 minutes.",
+      "Préparer une vinaigrette avec la moutarde, le vinaigre et l'huile, et en assaisonner la salade."
+    ]
+  },
+  {
+    "title": "Riz sauté aux légumes et à l'œuf",
+    "description": "La meilleure façon d'utiliser un reste de riz et quelques légumes.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 15, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["végétarien", "asiatique", "anti-gaspi"],
+    "ingredients": [
+      ["riz basmati", 300, "G"], ["œuf", 3, "PIECE"], ["petits pois surgelés", 150, "G"], ["carotte", 2, "PIECE"],
+      ["oignon", 1, "PIECE"], ["jambon blanc", 3, "PIECE", true], ["sauce soja", 3, "TBSP"],
+      ["huile de tournesol", 2, "TBSP"]
+    ],
+    "steps": [
+      "Cuire le riz et le laisser refroidir (un riz de la veille est idéal).",
+      "Faire sauter l'oignon et les carottes en petits dés dans l'huile, à feu vif.",
+      "Ajouter les petits pois et le jambon en dés, puis le riz, et faire sauter 5 minutes.",
+      "Pousser le riz sur le côté, brouiller les œufs dans la poêle, mélanger le tout et assaisonner de sauce soja."
+    ]
+  },
+  {
+    "title": "Semoule aux courgettes poêlées, feta et menthe",
+    "description": "Un plat frais, idéal quand il fait chaud.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 15, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["végétarien", "rapide", "été"],
+    "ingredients": [
+      ["courgette", 3, "PIECE"], ["feta", 200, "G"], ["semoule", 250, "G"], ["menthe fraîche", 0.5, "PIECE"],
+      ["citron", 1, "PIECE"], ["ail", 1, "PIECE"], ["huile d'olive", 3, "TBSP"], ["sel", 1, "PINCH"],
+      ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Verser la semoule dans un saladier, la couvrir du même volume d'eau bouillante salée et laisser gonfler 5 minutes.",
+      "Couper les courgettes en demi-rondelles et les faire dorer à feu vif dans l'huile avec l'ail.",
+      "Égrainer la semoule à la fourchette avec le jus de citron.",
+      "Servir les courgettes sur la semoule, avec la feta émiettée et la menthe ciselée."
+    ]
+  },
+  {
+    "title": "Hachis parmentier",
+    "description": "Une purée maison sur une viande parfumée, gratinée au four.",
+    "servings": 4, "prepMinutes": 25, "cookMinutes": 30, "difficulty": "MEDIUM", "cost": "MEDIUM",
+    "tags": ["four", "réconfortant", "famille"],
+    "ingredients": [
+      ["bœuf haché", 500, "G"], ["pomme de terre", 1, "KG"], ["oignon", 2, "PIECE"], ["lait", 150, "ML"],
+      ["beurre", 40, "G"], ["emmental râpé", 60, "G"], ["ail", 1, "PIECE"], ["persil", 0.5, "PIECE", true],
+      ["noix de muscade", 1, "PINCH"], ["sel", 2, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Cuire les pommes de terre épluchées 20 minutes à l'eau salée.",
+      "Pendant ce temps, faire revenir les oignons et l'ail, ajouter la viande et la cuire 10 minutes. Ajouter le persil.",
+      "Écraser les pommes de terre avec le lait chaud, le beurre et la muscade.",
+      "Étaler la viande dans un plat, couvrir de purée, parsemer d'emmental et gratiner 15 minutes à 200 °C."
+    ]
+  },
+  {
+    "title": "Soupe veloutée de butternut au lait de coco",
+    "description": "Une soupe douce et réconfortante pour les soirs d'automne.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 30, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["vegan", "soupe", "automne"],
+    "ingredients": [
+      ["butternut", 1, "PIECE"], ["oignon", 1, "PIECE"], ["carotte", 2, "PIECE"], ["lait de coco", 200, "ML"],
+      ["cube de bouillon de légumes", 1, "PIECE"], ["gingembre frais", 10, "G"], ["huile d'olive", 1, "TBSP"],
+      ["baguette", 1, "PIECE", true], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Éplucher la courge et les carottes, les couper en cubes. Émincer l'oignon.",
+      "Faire revenir l'oignon dans l'huile, ajouter les légumes, le gingembre et le cube, puis couvrir d'eau.",
+      "Cuire 25 minutes, jusqu'à ce que les légumes soient tendres.",
+      "Mixer avec le lait de coco, rectifier l'assaisonnement et servir avec du pain grillé."
+    ]
+  },
+  {
+    "title": "Taboulé aux légumes croquants",
+    "description": "Beaucoup d'herbes, beaucoup de citron : la version fraîche à préparer à l'avance.",
+    "servings": 4, "prepMinutes": 20, "cookMinutes": 0, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["vegan", "été", "sans cuisson"],
+    "ingredients": [
+      ["semoule", 250, "G"], ["tomate", 3, "PIECE"], ["concombre", 1, "PIECE"], ["poivron rouge", 1, "PIECE"],
+      ["oignon rouge", 1, "PIECE"], ["persil", 1, "PIECE"], ["menthe fraîche", 1, "PIECE"], ["citron", 2, "PIECE"],
+      ["huile d'olive", 5, "TBSP"], ["sel", 2, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Mélanger la semoule avec le jus des citrons, l'huile et 200 ml d'eau froide. Laisser gonfler 30 minutes au frais.",
+      "Couper les tomates, le concombre, le poivron et l'oignon en tout petits dés.",
+      "Ciseler finement le persil et la menthe.",
+      "Égrainer la semoule, ajouter les légumes et les herbes, saler, poivrer et garder au frais jusqu'au repas."
+    ]
+  },
+  {
+    "title": "Bowl de quinoa, avocat et pois chiches rôtis",
+    "description": "Un bol complet et coloré, croquant et frais à la fois.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 20, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["vegan", "bowl", "sain"],
+    "ingredients": [
+      ["quinoa", 250, "G"], ["pois chiches cuits", 400, "G"], ["avocat", 2, "PIECE"], ["tomate cerise", 200, "G"],
+      ["concombre", 1, "PIECE"], ["citron vert", 1, "PIECE"], ["paprika", 1, "TSP"], ["huile d'olive", 3, "TBSP"],
+      ["cacahuètes", 40, "G", true], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Rincer le quinoa et le cuire 12 minutes dans deux fois son volume d'eau.",
+      "Mélanger les pois chiches avec le paprika et une cuillère d'huile, puis les rôtir 20 minutes à 200 °C.",
+      "Couper l'avocat, les tomates et le concombre.",
+      "Répartir le quinoa dans des bols, ajouter les légumes et les pois chiches, arroser de citron vert et d'huile."
+    ]
+  },
+  {
+    "title": "Poulet mijoté aux carottes et au cumin, semoule",
+    "description": "Un plat parfumé aux épices douces, inspiré des cuisines du Maghreb.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 35, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["volaille", "épicé", "mijoté"],
+    "ingredients": [
+      ["blanc de poulet", 600, "G"], ["carotte", 4, "PIECE"], ["oignon", 2, "PIECE"], ["ail", 2, "PIECE"],
+      ["cumin", 2, "TSP"], ["paprika", 1, "TSP"], ["citron", 1, "PIECE"], ["cube de bouillon de volaille", 1, "PIECE"],
+      ["semoule", 250, "G"], ["coriandre fraîche", 0.5, "PIECE", true], ["huile d'olive", 2, "TBSP"],
+      ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Couper le poulet en morceaux et les carottes en rondelles épaisses.",
+      "Faire dorer le poulet dans l'huile, puis ajouter les oignons, l'ail et les épices.",
+      "Ajouter les carottes, le cube et 400 ml d'eau. Couvrir et laisser mijoter 30 minutes.",
+      "Préparer la semoule, arroser le plat de jus de citron et servir avec la coriandre."
+    ]
+  },
+  {
+    "title": "Cabillaud en papillote, poireaux et citron",
+    "description": "Le poisson cuit dans sa vapeur : tendre, léger, et sans odeur dans la cuisine.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 25, "difficulty": "EASY", "cost": "EXPENSIVE",
+    "tags": ["poisson", "léger", "four"],
+    "ingredients": [
+      ["cabillaud", 600, "G"], ["poireau", 2, "PIECE"], ["citron", 1, "PIECE"], ["beurre", 30, "G"],
+      ["pomme de terre", 800, "G"], ["thym séché", 1, "TSP"], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Préchauffer le four à 200 °C. Cuire les pommes de terre 20 minutes à la vapeur ou à l'eau.",
+      "Émincer les poireaux et les faire fondre 10 minutes dans le beurre.",
+      "Sur quatre feuilles de papier cuisson, déposer les poireaux, le poisson, une rondelle de citron et le thym.",
+      "Fermer les papillotes et cuire 15 minutes. Servir avec les pommes de terre."
+    ]
+  },
+  {
+    "title": "Tofu sauté au brocoli, sauce soja et miel",
+    "description": "Un sauté rapide au wok, sucré-salé et croquant.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 15, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["végétarien", "asiatique", "rapide"],
+    "ingredients": [
+      ["tofu ferme", 400, "G"], ["brocoli", 1, "PIECE"], ["poivron rouge", 1, "PIECE"], ["ail", 2, "PIECE"],
+      ["gingembre frais", 10, "G"], ["sauce soja", 4, "TBSP"], ["miel", 1, "TBSP"], ["riz basmati", 300, "G"],
+      ["huile de tournesol", 2, "TBSP"], ["cacahuètes", 30, "G", true]
+    ],
+    "steps": [
+      "Cuire le riz. Couper le tofu en cubes et le brocoli en petits bouquets.",
+      "Faire dorer le tofu dans l'huile à feu vif, puis le réserver.",
+      "Faire sauter le brocoli et le poivron 5 minutes avec l'ail et le gingembre.",
+      "Remettre le tofu, ajouter la sauce soja et le miel, laisser caraméliser une minute et servir avec le riz."
+    ]
+  },
+  {
+    "title": "Crevettes sautées à l'ail et au citron vert",
+    "description": "Des crevettes saisies en quelques minutes, relevées d'une pointe de piment.",
+    "servings": 4, "prepMinutes": 10, "cookMinutes": 15, "difficulty": "EASY", "cost": "EXPENSIVE",
+    "tags": ["fruits de mer", "rapide", "épicé"],
+    "ingredients": [
+      ["crevettes décortiquées", 400, "G"], ["ail", 3, "PIECE"], ["citron vert", 2, "PIECE"], ["riz basmati", 300, "G"],
+      ["beurre", 20, "G"], ["huile d'olive", 1, "TBSP"], ["piment de Cayenne", 1, "PINCH"],
+      ["coriandre fraîche", 0.5, "PIECE", true], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Cuire le riz.",
+      "Faire chauffer le beurre et l'huile, ajouter l'ail haché et le piment.",
+      "Saisir les crevettes 3 minutes de chaque côté, jusqu'à ce qu'elles soient roses.",
+      "Arroser de jus de citron vert, parsemer de coriandre et servir aussitôt avec le riz."
+    ]
+  },
+  {
+    "title": "Salade tiède de lentilles, chèvre et noix",
+    "description": "Une salade complète, servie tiède pour que le chèvre fonde un peu.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 25, "difficulty": "EASY", "cost": "CHEAP",
+    "tags": ["végétarien", "salade", "économique"],
+    "ingredients": [
+      ["lentilles vertes", 250, "G"], ["fromage de chèvre", 120, "G"], ["noix", 40, "G"], ["échalote", 1, "PIECE"],
+      ["salade verte", 1, "PIECE", true], ["moutarde", 1, "TSP"], ["vinaigre balsamique", 2, "TBSP"],
+      ["huile d'olive", 3, "TBSP"], ["persil", 0.5, "PIECE", true], ["sel", 1, "PINCH"], ["poivre", 1, "PINCH"]
+    ],
+    "steps": [
+      "Cuire les lentilles 25 minutes dans une grande quantité d'eau non salée, puis les égoutter.",
+      "Préparer une vinaigrette avec la moutarde, le vinaigre, l'huile, l'échalote hachée, le sel et le poivre.",
+      "Mélanger les lentilles encore tièdes avec la vinaigrette.",
+      "Servir sur la salade, avec le chèvre émietté, les noix concassées et le persil."
+    ]
+  },
+  {
+    "title": "Wraps au poulet, avocat et crudités",
+    "description": "À garnir à table : chacun compose le sien.",
+    "servings": 4, "prepMinutes": 15, "cookMinutes": 10, "difficulty": "EASY", "cost": "MEDIUM",
+    "tags": ["volaille", "rapide", "sans four"],
+    "ingredients": [
+      ["tortilla de blé", 8, "PIECE"], ["blanc de poulet", 400, "G"], ["avocat", 2, "PIECE"],
+      ["salade verte", 1, "PIECE"], ["tomate", 2, "PIECE"], ["maïs doux", 150, "G"], ["yaourt nature", 1, "PIECE"],
+      ["citron vert", 1, "PIECE"], ["paprika", 1, "TSP"], ["huile d'olive", 1, "TBSP"], ["sel", 1, "PINCH"]
+    ],
+    "steps": [
+      "Couper le poulet en lanières, l'assaisonner de paprika et le saisir 8 minutes dans l'huile.",
+      "Écraser l'avocat avec le jus du citron vert et un peu de sel.",
+      "Mélanger le yaourt avec une pincée de sel pour faire une sauce.",
+      "Réchauffer les tortillas et les garnir de poulet, d'avocat, de salade, de tomate, de maïs et de sauce."
+    ]
+  }
+]

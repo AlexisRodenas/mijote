@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/mijote_test}
+    username: ${TEST_DB_USER:mijote}
+    password: ${TEST_DB_PASSWORD:mijote}

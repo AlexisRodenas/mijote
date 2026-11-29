@@ -1,0 +1,20 @@
+# Local PostgreSQL for development: `docker compose up -d db`
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: mijote
+      POSTGRES_PASSWORD: mijote
+      POSTGRES_DB: mijote
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./scripts/create-test-db.sql:/docker-entrypoint-initdb.d/create-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mijote"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  db-data:

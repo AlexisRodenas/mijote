@@ -1,0 +1,15 @@
+# Local secrets and machine-specific files
+.local/
+.env
+.env.*
+*.log
+
+# Editors
+.idea/
+.vscode/
+*.iml
+
+# Front-end
+node_modules/
+dist/
+coverage/
