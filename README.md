@@ -12,17 +12,19 @@
 
 ## English
 
-Mijote plans the meals of your week from your tastes **and from what is already in your kitchen**, then writes the shopping list of what is missing. Members share their own recipes, rate and comment them.
+Mijote plans the meals of your week from your tastes and from what is already in your kitchen, then writes the shopping list of what is missing. Members share their own recipes, rate and comment them.
+
+I started this project to learn Java, Spring Boot and React, the stack I see most often in junior developer job offers.
 
 > **Status**: the REST API and the web interface work and are tested. Coming next: filling the pantry from a photo, then deployment.
 
 ### Features
 
-- **Account and preferences**: household size, diet (omnivore, pescatarian, vegetarian, vegan), allergens (the 14 EU allergens), ingredients you never want, maximum cooking time, number of meals per week.
-- **Pantry**: what you have at home, with expiry dates; what expires within 4 days is listed first. Quantities are merged and converted between units (2 onions ↔ 220 g, 2 tablespoons of oil ↔ 27.6 g).
-- **Community recipes**: search by title, diet, time and tag; create, edit, make public or private, rate and comment. Quantities follow the number of people. Allergens and compatible diets are computed from the ingredients. 26 original recipes are provided.
-- **Week planner**: suggests the meals of the week. With "use my stock first", it favours recipes the pantry already covers and ingredients that expire soon; the simulated stock is consumed meal after meal, so two recipes never count on the same three tomatoes. Any meal can be swapped.
-- **Shopping list**: only what is missing, scaled to the household, rounded to what you can buy and sorted by supermarket aisle. Ticking an item puts it in the pantry.
+- Account and preferences: household size, diet (omnivore, pescatarian, vegetarian, vegan), allergens (the 14 EU allergens), ingredients you never want, maximum cooking time, number of meals per week.
+- Pantry: what you have at home, with expiry dates; what expires within 4 days is listed first. Quantities are merged and converted between units (2 onions ↔ 220 g, 2 tablespoons of oil ↔ 27.6 g).
+- Community recipes: search by title, diet, time and tag; create, edit, make public or private, rate and comment. Quantities follow the number of people. Allergens and compatible diets are computed from the ingredients. 26 original recipes are provided.
+- Week planner: suggests the meals of the week. With "use my stock first", it favours recipes the pantry already covers and ingredients that expire soon; the simulated stock is consumed meal after meal, so two recipes can't both count on the same ingredients. Any meal can be swapped.
+- Shopping list: only what is missing, scaled to the household, rounded to what you can buy and sorted by supermarket aisle. Ticking an item puts it in the pantry.
 
 **Coming next**: photo of a shopping list or a receipt (OCR with Tesseract, or a vision AI when an API key is set) to fill the pantry, barcode scan with Open Food Facts, deployment.
 
@@ -101,17 +103,19 @@ Errors are returned as RFC 9457 problem details.
 
 ## Français
 
-Mijote planifie les repas de votre semaine selon vos goûts **et selon ce qu'il y a déjà dans votre cuisine**, puis écrit la liste de courses de ce qui manque. Les membres partagent leurs propres recettes, les notent et les commentent.
+Mijote planifie les repas de votre semaine selon vos goûts et selon ce qu'il y a déjà dans votre cuisine, puis écrit la liste de courses de ce qui manque. Les membres partagent leurs propres recettes, les notent et les commentent.
+
+J'ai commencé ce projet pour apprendre Java, Spring Boot et React, les technologies que je vois le plus souvent dans les offres de développeur junior.
 
 > **État** : l'API REST et l'interface web fonctionnent et sont testées. Prochaines étapes : remplir le garde-manger à partir d'une photo, puis la mise en ligne.
 
 ### Fonctionnalités
 
-- **Compte et préférences** : taille du foyer, régime (omnivore, pescétarien, végétarien, vegan), allergènes (les 14 allergènes européens), ingrédients refusés, temps de cuisine maximal, nombre de repas par semaine.
-- **Garde-manger** : ce que vous avez chez vous, avec les dates de péremption ; ce qui périme dans les 4 jours apparaît en premier. Les quantités sont additionnées et converties entre unités (2 oignons ↔ 220 g, 2 cuillères à soupe d'huile ↔ 27,6 g).
-- **Recettes communautaires** : recherche par titre, régime, temps et étiquette ; créer, modifier, rendre publiques ou privées, noter et commenter. Les quantités suivent le nombre de personnes. Les allergènes et les régimes compatibles sont calculés à partir des ingrédients. 26 recettes originales sont fournies.
-- **Planning de la semaine** : propose les repas de la semaine. Avec « utiliser d'abord mon garde-manger », il privilégie les recettes que le stock couvre déjà et les ingrédients qui périment bientôt ; le stock simulé est consommé repas après repas, pour que deux recettes ne comptent jamais sur les trois mêmes tomates. Chaque repas peut être remplacé.
-- **Liste de courses** : uniquement ce qui manque, adapté au foyer, arrondi à ce qu'on peut acheter et rangé par rayon. Cocher un article l'ajoute au garde-manger.
+- Compte et préférences : taille du foyer, régime (omnivore, pescétarien, végétarien, vegan), allergènes (les 14 allergènes européens), ingrédients refusés, temps de cuisine maximal, nombre de repas par semaine.
+- Garde-manger : ce que vous avez chez vous, avec les dates de péremption ; ce qui périme dans les 4 jours apparaît en premier. Les quantités sont additionnées et converties entre unités (2 oignons ↔ 220 g, 2 cuillères à soupe d'huile ↔ 27,6 g).
+- Recettes communautaires : recherche par titre, régime, temps et étiquette ; créer, modifier, rendre publiques ou privées, noter et commenter. Les quantités suivent le nombre de personnes. Les allergènes et les régimes compatibles sont calculés à partir des ingrédients. 26 recettes originales sont fournies.
+- Planning de la semaine : propose les repas de la semaine. Avec « utiliser d'abord mon garde-manger », il privilégie les recettes que le stock couvre déjà et les ingrédients qui périment bientôt ; le stock simulé est consommé repas après repas, pour que deux recettes ne comptent pas sur les mêmes ingrédients. Chaque repas peut être remplacé.
+- Liste de courses : uniquement ce qui manque, adapté au foyer, arrondi à ce qu'on peut acheter et rangé par rayon. Cocher un article l'ajoute au garde-manger.
 
 **À venir** : photo d'une liste de courses ou d'un ticket de caisse (OCR avec Tesseract, ou IA de vision si une clé API est configurée) pour remplir le garde-manger, scan de codes-barres avec Open Food Facts, mise en ligne.
 
